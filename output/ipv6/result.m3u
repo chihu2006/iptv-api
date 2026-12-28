@@ -3,8 +3,6 @@
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
 #EXTINF:-1 tvg-id="BBC Two" tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Two.png" group-title="📺英国频道",BBC Two
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/235
-#EXTINF:-1 tvg-id="BBC Two" tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Two.png" group-title="📺英国频道",BBC Two
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC Three" tvg-name="BBC Three" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Three.png" group-title="📺英国频道",BBC Three
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110054
 #EXTINF:-1 tvg-id="BBC Four" tvg-name="BBC Four" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Four.png" group-title="📺英国频道",BBC Four
@@ -487,5 +485,5 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/怀旧剧场.png" group-title="💰央视付费频道",怀旧剧场
 http://173.208.212.130:8181/720p/hjjc.m3u8
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-27 10:47:03
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-28 12:36:23
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

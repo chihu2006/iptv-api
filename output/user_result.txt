@@ -2,10 +2,11 @@
 BBC One,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
 BBC One,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 BBC Two,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/235
-BBC Two,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+BBC Two,http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 BBC Three,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110054
+BBC Three,http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 BBC Four,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98851
-BBC Four,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+BBC Four,http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 BBC Parliament,http://lisabontv.pro:8080/tjPYdQpZ/kYXxX5x8yKgd/436262
 ITV 1,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120268
 ITV 1,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98826
@@ -49,8 +50,10 @@ Sky Sci-Fi,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/329
 Sky Witness,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/297
 U&Alibi,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98855
 U&Dave,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98844
+U&Dave,http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 U&Drama,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37124
 U&Eden,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/272
+U&Eden,http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 U&Gold,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37126
 U&W,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/83056
 
@@ -336,7 +339,7 @@ NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8
 龙华卡通台,http://cdn5.163189.xyz/163189/lhkt
 Nick Jr.,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/1268
 Disney XD,http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
-Disney XD,http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+Disney XD,http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 
 🎮游戏频道,#genre#
 
@@ -374,4 +377,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 
 🕘️更新时间,#genre#
-2026-12-27 10:47:03,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2026-12-28 12:36:23,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

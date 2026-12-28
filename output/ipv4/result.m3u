@@ -5,12 +5,16 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC Two" tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Two.png" group-title="📺英国频道",BBC Two
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/235
+#EXTINF:-1 tvg-id="BBC Two" tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Two.png" group-title="📺英国频道",BBC Two
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 #EXTINF:-1 tvg-id="BBC Three" tvg-name="BBC Three" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Three.png" group-title="📺英国频道",BBC Three
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110054
+#EXTINF:-1 tvg-id="BBC Three" tvg-name="BBC Three" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Three.png" group-title="📺英国频道",BBC Three
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 #EXTINF:-1 tvg-id="BBC Four" tvg-name="BBC Four" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Four.png" group-title="📺英国频道",BBC Four
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98851
 #EXTINF:-1 tvg-id="BBC Four" tvg-name="BBC Four" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Four.png" group-title="📺英国频道",BBC Four
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-id="BBC Parliament" tvg-name="BBC Parliament" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC Parliament.png" group-title="📺英国频道",BBC Parliament
 http://lisabontv.pro:8080/tjPYdQpZ/kYXxX5x8yKgd/436262
 #EXTINF:-1 tvg-id="ITV 1" tvg-name="ITV 1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ITV 1.png" group-title="📺英国频道",ITV 1
@@ -93,10 +97,14 @@ http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/297
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98855
 #EXTINF:-1 tvg-id="U&Dave" tvg-name="U&Dave" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Dave.png" group-title="📺英国频道",U&Dave
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98844
+#EXTINF:-1 tvg-id="U&Dave" tvg-name="U&Dave" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Dave.png" group-title="📺英国频道",U&Dave
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 #EXTINF:-1 tvg-id="U&Drama" tvg-name="U&Drama" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Drama.png" group-title="📺英国频道",U&Drama
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37124
 #EXTINF:-1 tvg-id="U&Eden" tvg-name="U&Eden" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Eden.png" group-title="📺英国频道",U&Eden
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/272
+#EXTINF:-1 tvg-id="U&Eden" tvg-name="U&Eden" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Eden.png" group-title="📺英国频道",U&Eden
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #EXTINF:-1 tvg-id="U&Gold" tvg-name="U&Gold" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Gold.png" group-title="📺英国频道",U&Gold
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37126
 #EXTINF:-1 tvg-id="U&W" tvg-name="U&W" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&W.png" group-title="📺英国频道",U&W
@@ -504,7 +512,7 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/1268
 #EXTINF:-1 tvg-id="Disney XD" tvg-name="Disney XD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Disney XD.png" group-title="🪁动画频道",Disney XD
 http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
 #EXTINF:-1 tvg-id="Disney XD" tvg-name="Disney XD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Disney XD.png" group-title="🪁动画频道",Disney XD
-http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/风云音乐.png" group-title="🎵音乐频道",风云音乐
 http://173.208.212.130:8181/1080p/fyyy.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/风云音乐.png" group-title="🎵音乐频道",风云音乐
@@ -543,5 +551,5 @@ http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-27 10:47:03
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-28 12:36:23
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

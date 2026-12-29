@@ -40,9 +40,11 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37151
 #EXTINF:-1 tvg-id="Channel 4" tvg-name="Channel 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 4.png" group-title="📺英国频道",Channel 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98848
 #EXTINF:-1 tvg-id="Channel 4" tvg-name="Channel 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 4.png" group-title="📺英国频道",Channel 4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 #EXTINF:-1 tvg-id="E4" tvg-name="E4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/E4.png" group-title="📺英国频道",E4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98833
+#EXTINF:-1 tvg-id="E4" tvg-name="E4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/E4.png" group-title="📺英国频道",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #EXTINF:-1 tvg-id="E4 Extra" tvg-name="E4 Extra" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/E4 Extra.png" group-title="📺英国频道",E4 Extra
 http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 #EXTINF:-1 tvg-id="Film 4" tvg-name="Film 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Film 4.png" group-title="📺英国频道",Film 4
@@ -89,6 +91,8 @@ http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/128085
 http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/595207
 #EXTINF:-1 tvg-id="Sky Mix" tvg-name="Sky Mix" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Mix.png" group-title="📺英国频道",Sky Mix
 http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/25034
+#EXTINF:-1 tvg-id="Sky Mix" tvg-name="Sky Mix" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Mix.png" group-title="📺英国频道",Sky Mix
+http://94.130.33.171:8089/43/index.m3u8
 #EXTINF:-1 tvg-id="Sky Nature" tvg-name="Sky Nature" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Nature.png" group-title="📺英国频道",Sky Nature
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/327
 #EXTINF:-1 tvg-id="Sky One" tvg-name="Sky One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky One.png" group-title="📺英国频道",Sky One
@@ -144,55 +148,13 @@ http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/MTV Live.png" group-title="📺美国频道",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="TVB翡翠台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB翡翠台.png" group-title="📺香港",TVB翡翠台
-http://cdn5.163189.xyz/163189/fct
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="TVB翡翠台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB翡翠台.png" group-title="📺香港",TVB翡翠台
-http://cdn5.163189.xyz/163189/hlfct
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="TVB翡翠台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB翡翠台.png" group-title="📺香港",TVB翡翠台
-http://cdn5.163189.xyz/163189/hlt
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="TVB翡翠台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB翡翠台.png" group-title="📺香港",TVB翡翠台
 http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="TVB明珠台" tvg-name="TVB明珠台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB明珠台.png" group-title="📺香港",TVB明珠台
 http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线新闻.png" group-title="📺香港",TVB无线新闻
-http://cdn5.163189.xyz/163189/wxxw
-#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线新闻.png" group-title="📺香港",TVB无线新闻
-http://cdn5.163189.xyz/163189/wxxwt
-#EXTINF:-1 tvg-id="TVB无线星河" tvg-name="TVB无线星河" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线星河.png" group-title="📺香港",TVB无线星河
-http://cdn5.163189.xyz/163189/tvbxh
-#EXTINF:-1 tvg-id="TVB无线星河" tvg-name="TVB无线星河" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线星河.png" group-title="📺香港",TVB无线星河
-http://cdn5.163189.xyz/163189/xinghe
-#EXTINF:-1 tvg-id="TVB无线星河" tvg-name="TVB无线星河" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线星河.png" group-title="📺香港",TVB无线星河
-http://cdn5.163189.xyz/163189/tvbxh2
 #EXTINF:-1 tvg-id="TVB无线星河" tvg-name="TVB无线星河" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB无线星河.png" group-title="📺香港",TVB无线星河
 https://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB娱乐新闻.png" group-title="📺香港",TVB娱乐新闻
-http://cdn5.163189.xyz/163189/ylxw
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB Plus.png" group-title="📺香港",TVB Plus
-http://cdn5.163189.xyz/163189/tvbp
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB Plus.png" group-title="📺香港",TVB Plus
-http://cdn5.163189.xyz/163189/tvbpvtt
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB Plus.png" group-title="📺香港",TVB Plus
-http://cdn5.163189.xyz/163189/tvbp2
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB Plus.png" group-title="📺香港",TVB Plus
 https://cdn3.indevs.in/stream/tvb/tvbp/
-#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB1.png" group-title="📺香港",TVB1
-http://cdn5.163189.xyz/163189/tvb1
-#EXTINF:-1 tvg-id="翡翠剧集台(北美)" tvg-name="翡翠剧集台(北美)" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/翡翠剧集台(北美).png" group-title="📺香港",翡翠剧集台(北美)
-http://cdn5.163189.xyz/163189/tvbd
-#EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/凤凰卫视中文台.png" group-title="📺香港",凤凰卫视中文台
-http://cdn5.163189.xyz/163189/fhzw
-#EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/凤凰卫视香港台.png" group-title="📺香港",凤凰卫视香港台
-http://cdn5.163189.xyz/163189/fhhk
-#EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰资讯" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/凤凰资讯.png" group-title="📺香港",凤凰资讯
-http://cdn5.163189.xyz/163189/fhzx
-#EXTINF:-1 tvg-id="港台电视 31" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/RTHK31.png" group-title="📺香港",RTHK31
-http://cdn5.163189.xyz/163189/rthk31
-#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/RTHK32.png" group-title="📺香港",RTHK32
-http://cdn5.163189.xyz/163189/rthk32
-#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVBJ1.png" group-title="📺香港",TVBJ1
-http://cdn5.163189.xyz/163189/j1
-#EXTINF:-1 tvg-id="Viutv" tvg-name="Viutv" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Viutv.png" group-title="📺香港",Viutv
-http://cdn5.163189.xyz/163189/viu
 #EXTINF:-1 tvg-id="Viutv" tvg-name="Viutv" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Viutv.png" group-title="📺香港",Viutv
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVBS新闻.png" group-title="📺台湾",TVBS新闻
@@ -201,40 +163,22 @@ http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 http://167.88.62.43:64018/0.ts
 #EXTINF:-1 tvg-id="寰宇新闻台" tvg-name="寰宇新闻台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/寰宇新闻台.png" group-title="📺台湾",寰宇新闻台
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="Now新闻" tvg-name="Now新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Now新闻.png" group-title="📺台湾",Now新闻
-http://cdn5.163189.xyz/163189/now
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-1.png" group-title="📺央视频道",CCTV-1
-http://cdn5.163189.xyz/163189/rthk33
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-1.png" group-title="📺央视频道",CCTV-1
-http://cdn5.163189.xyz/163189/cctv1
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-1.png" group-title="📺央视频道",CCTV-1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-1.png" group-title="📺央视频道",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-2.png" group-title="📺央视频道",CCTV-2
-http://cdn5.163189.xyz/163189/cctv2
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-2.png" group-title="📺央视频道",CCTV-2
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-2.png" group-title="📺央视频道",CCTV-2
 http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-3.png" group-title="📺央视频道",CCTV-3
-http://cdn5.163189.xyz/163189/cctv3
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-3.png" group-title="📺央视频道",CCTV-3
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-3.png" group-title="📺央视频道",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-4.png" group-title="📺央视频道",CCTV-4
-http://cdn5.163189.xyz/163189/cctv4
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-4.png" group-title="📺央视频道",CCTV-4
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5.png" group-title="📺央视频道",CCTV-5
-http://cdn5.163189.xyz/163189/cctv5
-#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5.png" group-title="📺央视频道",CCTV-5
-http://cdn5.163189.xyz/163189/cctv5-2
-#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5.png" group-title="📺央视频道",CCTV-5
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
-http://cdn5.163189.xyz/163189/cctv6
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
@@ -242,69 +186,45 @@ http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-7.png" group-title="📺央视频道",CCTV-7
-http://cdn5.163189.xyz/163189/cctv7
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-7.png" group-title="📺央视频道",CCTV-7
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-7.png" group-title="📺央视频道",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-8.png" group-title="📺央视频道",CCTV-8
-http://cdn5.163189.xyz/163189/cctv8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-9.png" group-title="📺央视频道",CCTV-9
-http://cdn5.163189.xyz/163189/cctv9
-#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-9.png" group-title="📺央视频道",CCTV-9
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-9.png" group-title="📺央视频道",CCTV-9
 https://xykt-fix.github.io/Y77.m3u8
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-10.png" group-title="📺央视频道",CCTV-10
-http://cdn5.163189.xyz/163189/cctv10
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-10.png" group-title="📺央视频道",CCTV-10
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-10.png" group-title="📺央视频道",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-11.png" group-title="📺央视频道",CCTV-11
-http://cdn5.163189.xyz/163189/cctv11
-#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-11.png" group-title="📺央视频道",CCTV-11
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-11.png" group-title="📺央视频道",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-12.png" group-title="📺央视频道",CCTV-12
-http://cdn5.163189.xyz/163189/cctv12
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-12.png" group-title="📺央视频道",CCTV-12
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-12.png" group-title="📺央视频道",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
-http://cdn5.163189.xyz/163189/cctv13-2
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
-http://cdn5.163189.xyz/163189/cctv13
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-14.png" group-title="📺央视频道",CCTV-14
-http://cdn5.163189.xyz/163189/cctv14
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-14.png" group-title="📺央视频道",CCTV-14
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-14.png" group-title="📺央视频道",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-15.png" group-title="📺央视频道",CCTV-15
-http://cdn5.163189.xyz/163189/cctv15
-#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-15.png" group-title="📺央视频道",CCTV-15
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-15.png" group-title="📺央视频道",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-16.png" group-title="📺央视频道",CCTV-16
-http://cdn5.163189.xyz/163189/cctv16
-#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-16.png" group-title="📺央视频道",CCTV-16
-http://cdn5.163189.xyz/163189/cctv16-2
-#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-16.png" group-title="📺央视频道",CCTV-16
 http://183.129.255.66:8480/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-17.png" group-title="📺央视频道",CCTV-17
-http://cdn5.163189.xyz/163189/cctv17
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-17.png" group-title="📺央视频道",CCTV-17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-17.png" group-title="📺央视频道",CCTV-17
@@ -367,26 +287,14 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/江西卫视.png" group-title="📡地方卫视",江西卫视
 http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/海峡卫视.png" group-title="📡地方卫视",海峡卫视
-http://cdn5.163189.xyz/163189/hxws
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/海峡卫视.png" group-title="📡地方卫视",海峡卫视
-http://cdn5.163189.xyz/163189/hxws2
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/三沙卫视.png" group-title="📡地方卫视",三沙卫视
 https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/上海教育.png" group-title="☘️上海频道",上海教育
 http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广东珠江.png" group-title="☘️广东频道",广东珠江
-http://cdn5.163189.xyz/163189/gdzj
-#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广州综合.png" group-title="☘️广东频道",广州综合
-http://cdn5.163189.xyz/163189/gzzh
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广州综合.png" group-title="☘️广东频道",广州综合
 https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广州综合.png" group-title="☘️广东频道",广州综合
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广州新闻.png" group-title="☘️广东频道",广州新闻
-http://cdn5.163189.xyz/163189/gzxw
-#EXTINF:-1 tvg-id="广州南国都市" tvg-name="广州南国都市" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广州南国都市.png" group-title="☘️广东频道",广州南国都市
-http://cdn5.163189.xyz/163189/ngds
 #EXTINF:-1 tvg-id="浙江公共新闻" tvg-name="浙江公共新闻" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/浙江公共新闻.png" group-title="☘️浙江频道",浙江公共新闻
 http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/浙江国际.png" group-title="☘️浙江频道",浙江国际
@@ -406,45 +314,13 @@ http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="哈尔滨影视" tvg-name="哈尔滨影视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/哈尔滨影视.png" group-title="☘️黑龙江频道",哈尔滨影视
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="老故事" tvg-name="重温经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/重温经典.png" group-title="🎬电影频道",重温经典
-http://cdn5.163189.xyz/163189/cwjd
-#EXTINF:-1 tvg-id="老故事" tvg-name="重温经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/重温经典.png" group-title="🎬电影频道",重温经典
-http://cdn5.163189.xyz/163189/cwjd2
-#EXTINF:-1 tvg-id="老故事" tvg-name="重温经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/重温经典.png" group-title="🎬电影频道",重温经典
 http://8.138.7.223/tv/cwjd.php
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/天映经典.png" group-title="🎬电影频道",天映经典
-http://cdn5.163189.xyz/163189/ccm
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/天映经典.png" group-title="🎬电影频道",天映经典
-http://cdn5.163189.xyz/163189/ccm2
-#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/东森电影.png" group-title="🎬电影频道",东森电影
-http://cdn5.163189.xyz/163189/dsdy
-#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/东森洋片.png" group-title="🎬电影频道",东森洋片
-http://cdn5.163189.xyz/163189/dsyp
-#EXTINF:-1 tvg-id="龙华电影台" tvg-name="龙华电影台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/龙华电影台.png" group-title="🎬电影频道",龙华电影台
-http://cdn5.163189.xyz/163189/lhdy
-#EXTINF:-1 tvg-id="龙华日韩台" tvg-name="龙华日韩台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/龙华日韩台.png" group-title="🎬电影频道",龙华日韩台
-http://cdn5.163189.xyz/163189/lhrh
-#EXTINF:-1 tvg-id="CM+" tvg-name="CM+" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CM+.png" group-title="🎬电影频道",CM+
-http://cdn5.163189.xyz/163189/aod
 #EXTINF:-1 tvg-id="CM+" tvg-name="CM+" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CM+.png" group-title="🎬电影频道",CM+
 https://cdn3.indevs.in/stream/live/aod/
 #EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro AEC.png" group-title="🎬电影频道",Astro AEC
-http://cdn5.163189.xyz/163189/aec
-#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro AEC.png" group-title="🎬电影频道",Astro AEC
 https://cdn3.indevs.in/stream/live/aec/
-#EXTINF:-1 tvg-id="Astro QJ" tvg-name="Astro QJ" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro QJ.png" group-title="🎬电影频道",Astro QJ
-http://cdn5.163189.xyz/163189/qj
-#EXTINF:-1 tvg-id="Astro 欢喜" tvg-name="Astro 欢喜" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro 欢喜.png" group-title="🎬电影频道",Astro 欢喜
-http://cdn5.163189.xyz/163189/hxt
 #EXTINF:-1 tvg-id="Astro 欢喜" tvg-name="Astro 欢喜" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro 欢喜.png" group-title="🎬电影频道",Astro 欢喜
 https://cdn3.indevs.in/stream/live/hxt/
-#EXTINF:-1 tvg-id="Astro iQIYI" tvg-name="Astro iQIYI" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Astro iQIYI.png" group-title="🎬电影频道",Astro iQIYI
-http://cdn5.163189.xyz/163189/iqiyi
-#EXTINF:-1 tvg-id="TVB亚洲武侠" tvg-name="TVB亚洲武侠" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TVB亚洲武侠.png" group-title="🎬电影频道",TVB亚洲武侠
-http://cdn5.163189.xyz/163189/yzwx
-#EXTINF:-1 tvg-id="龙华偶像台" tvg-name="龙华偶像台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/龙华偶像台.png" group-title="🎬电影频道",龙华偶像台
-http://cdn5.163189.xyz/163189/lhox
-#EXTINF:-1 tvg-id="龙华经典台" tvg-name="龙华经典台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/龙华经典台.png" group-title="🎬电影频道",龙华经典台
-http://cdn5.163189.xyz/163189/lhjd
 #EXTINF:-1 tvg-id="24 Hour Free Movies" tvg-name="24 Hour Free Movies" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/24 Hour Free Movies.png" group-title="🎬电影频道",24 Hour Free Movies
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-id="5 Action" tvg-name="5ACTION UK" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/5ACTION UK.png" group-title="🎬电影频道",5ACTION UK
@@ -474,15 +350,7 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98797
 #EXTINF:-1 tvg-id="Sky Cinema Sci-Fi & Horror UK" tvg-name="Sky Cinema Sci-Fi & Horror UK" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Cinema Sci-Fi & Horror UK.png" group-title="🎬电影频道",Sky Cinema Sci-Fi & Horror UK
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98792
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5+.png" group-title="🏀体育频道",CCTV-5+
-http://cdn5.163189.xyz/163189/cctv5p
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5+.png" group-title="🏀体育频道",CCTV-5+
-http://cdn5.163189.xyz/163189/cctv5p-2
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-5+.png" group-title="🏀体育频道",CCTV-5+
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/广东体育.png" group-title="🏀体育频道",广东体育
-http://cdn5.163189.xyz/163189/gdty
-#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/五星体育.png" group-title="🏀体育频道",五星体育
-http://cdn5.163189.xyz/163189/wxty
 #EXTINF:-1 tvg-id="TNT SPORTS 1" tvg-name="TNT SPORTS 1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 1.png" group-title="🏀体育频道",TNT SPORTS 1
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110708
 #EXTINF:-1 tvg-id="TNT SPORTS 2" tvg-name="TNT SPORTS 2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 2.png" group-title="🏀体育频道",TNT SPORTS 2
@@ -521,8 +389,6 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://173.208.212.130:8181/720p/fyzq.m3u8
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/风云足球.png" group-title="🏀体育频道",风云足球
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="龙华卡通台" tvg-name="龙华卡通台" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/龙华卡通台.png" group-title="🪁动画频道",龙华卡通台
-http://cdn5.163189.xyz/163189/lhkt
 #EXTINF:-1 tvg-id="Nick Jr." tvg-name="Nick Jr." tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Nick Jr..png" group-title="🪁动画频道",Nick Jr.
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/1268
 #EXTINF:-1 tvg-id="Disney XD" tvg-name="Disney XD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Disney XD.png" group-title="🪁动画频道",Disney XD
@@ -542,11 +408,7 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/1446
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CNA.png" group-title="📺新加坡",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-id="Channel 5 HD" tvg-name="Channel 5 HD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 5 HD.png" group-title="📺新加坡",Channel 5 HD
-http://cdn5.163189.xyz/163189/ch5
-#EXTINF:-1 tvg-id="Channel 8 HD" tvg-name="Channel 8 HD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 8 HD.png" group-title="📺新加坡",Channel 8 HD
-http://cdn5.163189.xyz/163189/ch8
-#EXTINF:-1 tvg-id="Channel U HD" tvg-name="Channel U HD" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel U HD.png" group-title="📺新加坡",Channel U HD
-http://cdn5.163189.xyz/163189/chu
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 tvg-id="ARIRANG" tvg-name="ARIRANG" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ARIRANG.png" group-title="📺韩国",ARIRANG
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/央视台球.png" group-title="💰央视付费频道",央视台球
@@ -567,5 +429,5 @@ http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-28 12:36:23
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-29 11:48:59
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

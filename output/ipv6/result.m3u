@@ -29,6 +29,10 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98833
 http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 #EXTINF:-1 tvg-id="Film 4" tvg-name="Film 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Film 4.png" group-title="📺英国频道",Film 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
+#EXTINF:-1 tvg-id="Film 4" tvg-name="Film 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Film 4.png" group-title="📺英国频道",Film 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 #EXTINF:-1 tvg-id="More 4" tvg-name="More 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/More 4.png" group-title="📺英国频道",More 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
 #EXTINF:-1 tvg-id="4 seven" tvg-name="4 seven" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/4 seven.png" group-title="📺英国频道",4 seven
@@ -241,8 +245,6 @@ http://cdn5.163189.xyz/163189/cctv13-2
 http://cdn5.163189.xyz/163189/cctv13
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-13.png" group-title="📺央视频道",CCTV-13
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-14.png" group-title="📺央视频道",CCTV-14
 http://cdn5.163189.xyz/163189/cctv14
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-14.png" group-title="📺央视频道",CCTV-14
@@ -487,5 +489,5 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/怀旧剧场.png" group-title="💰央视付费频道",怀旧剧场
 http://173.208.212.130:8181/720p/hjjc.m3u8
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-30 11:23:50
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2026-12-31 11:42:47
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

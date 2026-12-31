@@ -14,6 +14,7 @@ Channel 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98848
 E4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98833
 E4 Extra,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 Film 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
+Film 4,https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 More 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
 4 seven,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 Channel 5,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98847
@@ -128,7 +129,6 @@ CCTV-12,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-H
 CCTV-13,http://cdn5.163189.xyz/163189/cctv13-2
 CCTV-13,http://cdn5.163189.xyz/163189/cctv13
 CCTV-13,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-CCTV-13,http://go.bkpcp.top/mg/cctv13
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV-15,http://cdn5.163189.xyz/163189/cctv15
@@ -337,4 +337,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 
 🕘️更新时间,#genre#
-2026-12-30 11:23:50,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2026-12-31 11:42:47,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

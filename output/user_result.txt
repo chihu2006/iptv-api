@@ -22,6 +22,7 @@ E4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98833
 E4,http://85.237.89.70:9590/uk-s/E4/index.m3u8
 E4 Extra,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 Film 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
+Film 4,https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 More 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
 4 seven,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 Channel 5,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98847
@@ -42,6 +43,7 @@ Sky Documentaries,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/326
 Sky History,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/2113490
 Sky History 2,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/128085
 Sky Kids,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/595207
+Sky Kids,http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 Sky Mix,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/25034
 Sky Nature,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/327
 Sky One,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37149
@@ -149,7 +151,6 @@ CCTV-13,http://cdn5.163189.xyz/163189/cctv13-2
 CCTV-13,http://cdn5.163189.xyz/163189/cctv13
 CCTV-13,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-13,http://74.91.26.218:82/live/cctv13hd.m3u8
-CCTV-13,http://go.bkpcp.top/mg/cctv13
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV-14,http://74.91.26.218:82/live/cctv14hd.m3u8
@@ -378,4 +379,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 
 🕘️更新时间,#genre#
-2026-12-30 11:23:50,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2026-12-31 11:42:46,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

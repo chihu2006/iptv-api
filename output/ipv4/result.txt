@@ -40,6 +40,7 @@ Sky Documentaries,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/326
 Sky History,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/2113490
 Sky History 2,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/128085
 Sky Kids,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/595207
+Sky Kids,http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 Sky Mix,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/25034
 Sky Nature,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/327
 Sky One,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37149
@@ -369,4 +370,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 
 🕘️更新时间,#genre#
-2026-12-30 11:23:50,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2026-12-31 11:42:46,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

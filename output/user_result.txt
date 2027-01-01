@@ -269,8 +269,6 @@ TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 ☘️青海频道,#genre#
 
 ☘️黑龙江频道,#genre#
-哈尔滨新闻综合,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
-哈尔滨影视,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 
 🎬电影频道,#genre#
 重温经典,http://cdn5.163189.xyz/163189/cwjd
@@ -379,4 +377,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 
 🕘️更新时间,#genre#
-2026-12-31 11:42:46,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2027-01-01 11:56:49,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

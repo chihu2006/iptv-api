@@ -16,6 +16,7 @@ E4 Extra,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 Film 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
 Film 4,https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 More 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
+More 4,https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
 4 seven,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 Channel 5,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98847
 5 Action,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/202666
@@ -337,4 +338,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 
 🕘️更新时间,#genre#
-2027-01-01 11:56:49,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2027-01-02 10:57:12,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

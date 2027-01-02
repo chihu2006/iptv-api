@@ -35,6 +35,10 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 #EXTINF:-1 tvg-id="More 4" tvg-name="More 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/More 4.png" group-title="📺英国频道",More 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
+#EXTINF:-1 tvg-id="More 4" tvg-name="More 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/More 4.png" group-title="📺英国频道",More 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
 #EXTINF:-1 tvg-id="4 seven" tvg-name="4 seven" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/4 seven.png" group-title="📺英国频道",4 seven
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 #EXTINF:-1 tvg-id="Channel 5" tvg-name="Channel 5" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 5.png" group-title="📺英国频道",Channel 5
@@ -489,5 +493,5 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/怀旧剧场.png" group-title="💰央视付费频道",怀旧剧场
 http://173.208.212.130:8181/720p/hjjc.m3u8
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2027-01-01 11:56:49
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2027-01-02 10:57:12
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

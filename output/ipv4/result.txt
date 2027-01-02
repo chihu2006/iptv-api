@@ -15,14 +15,18 @@ ITV 2,http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 ITV 3,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98824
 ITV 3,http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 ITV 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98823
+ITV 4,http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 ITV Quiz,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37151
+ITV Quiz,http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 Channel 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98848
 Channel 4,http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 E4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98833
 E4,http://85.237.89.70:9590/uk-s/E4/index.m3u8
 E4 Extra,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 Film 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
+Film 4,http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
 More 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
+More 4,http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
 4 seven,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 Channel 5,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98847
 5 Action,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/202666
@@ -31,6 +35,7 @@ Channel 5,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98847
 5 USA,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/247
 Quest,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110055
 S4C,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/269
+S4C,http://85.237.89.70:9590/uk-s/S4C/index.m3u8
 Sky News,https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
 Sky Arts,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98808
 Sky Atlantic,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37099
@@ -40,19 +45,22 @@ Sky Documentaries,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/326
 Sky History,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/2113490
 Sky History 2,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/128085
 Sky Kids,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/595207
-Sky Kids,http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 Sky Mix,http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/25034
 Sky Nature,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/327
+Sky Nature,http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 Sky One,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37149
 Sky Sci-Fi,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/329
+Sky Sci-Fi,http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
 Sky Witness,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/297
 U&Alibi,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98855
+U&Alibi,http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 U&Dave,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98844
 U&Dave,http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 U&Drama,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37124
 U&Eden,http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/272
 U&Eden,http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 U&Gold,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37126
+U&Gold,http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 U&W,http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/83056
 
 📺美国频道,#genre#
@@ -123,7 +131,6 @@ CCTV-5,http://cdn5.163189.xyz/163189/cctv5-2
 CCTV-5,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 CCTV-6,http://cdn5.163189.xyz/163189/cctv6
 CCTV-6,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-CCTV-6,http://69.30.245.50/live/cctv6.m3u8
 CCTV-7,http://cdn5.163189.xyz/163189/cctv7
 CCTV-7,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 CCTV-7,http://74.91.26.218:82/live/cctv7hd.m3u8
@@ -158,6 +165,7 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 CCTV-17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV-17,http://183.129.255.66:8480/hls/18/index.m3u8
 CCTV-17,http://74.91.26.218:82/live/cctv17hd.m3u8
+CCTV-4K,http://198.204.240.250:82/live/cctv4k.m3u8
 CCTV-8K,http://192.151.150.154/live/cctv8k.m3u8
 CGTN,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
@@ -261,6 +269,8 @@ TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
 ☘️青海频道,#genre#
 
 ☘️黑龙江频道,#genre#
+哈尔滨新闻综合,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+哈尔滨影视,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 
 🎬电影频道,#genre#
 重温经典,http://cdn5.163189.xyz/163189/cwjd
@@ -304,19 +314,29 @@ CCTV-5+,http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 广东体育,http://cdn5.163189.xyz/163189/gdty
 五星体育,http://cdn5.163189.xyz/163189/wxty
 TNT SPORTS 1,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110708
+TNT SPORTS 1,http://57.128.184.116:80/stream/729/index.m3u8
 TNT SPORTS 2,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89213
+TNT SPORTS 2,http://57.128.184.116/stream/730/index.m3u8
 TNT SPORTS 3,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89212
+TNT SPORTS 3,http://57.128.184.116/stream/731/index.m3u8
 TNT SPORTS 4,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89211
+TNT SPORTS 4,http://57.128.184.116/stream/732/index.m3u8
 SKY SPORTS FOOTBALL,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120349
+SKY SPORTS FOOTBALL,http://15.204.22.117/stream/837/index.m3u8
 SKY SPORTS PREMIER LEAGUE,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120355
 SKY SPORTS ACTION,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120346
 SKY SPORTS MIX,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120352
 SKY SPORTS NEWS,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120353
+SKY SPORTS NEWS,http://15.204.22.117/stream/1530/index.m3u8
 SKY SPORTS CRICKET,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120347
+SKY SPORTS CRICKET,http://15.204.22.117/stream/838/index.m3u8
 Sky Sports Tennis,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120357
 SKY SPORTS F1,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120348
+SKY SPORTS F1,http://15.204.22.117/stream/840/index.m3u8
 SKY SPORTS GOLF,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120350
+SKY SPORTS GOLF,http://15.204.22.117:80/stream/839/index.m3u8
 SKY SPORTS RACING,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120356
+SKY SPORTS RACING,http://15.204.22.117/stream/845/index.m3u8
 Premier Sports 1,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98771
 Premier Sports 2,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98770
 NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8
@@ -368,4 +388,4 @@ ARIRANG,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 
 🕘️更新时间,#genre#
-2027-01-01 11:56:49,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
+2027-01-02 10:57:12,http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265

@@ -31,8 +31,12 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98824
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:-1 tvg-id="ITV 4" tvg-name="ITV 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ITV 4.png" group-title="📺英国频道",ITV 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98823
+#EXTINF:-1 tvg-id="ITV 4" tvg-name="ITV 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ITV 4.png" group-title="📺英国频道",ITV 4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-id="ITV Quiz" tvg-name="ITV Quiz" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ITV Quiz.png" group-title="📺英国频道",ITV Quiz
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37151
+#EXTINF:-1 tvg-id="ITV Quiz" tvg-name="ITV Quiz" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/ITV Quiz.png" group-title="📺英国频道",ITV Quiz
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 #EXTINF:-1 tvg-id="Channel 4" tvg-name="Channel 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 4.png" group-title="📺英国频道",Channel 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98848
 #EXTINF:-1 tvg-id="Channel 4" tvg-name="Channel 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 4.png" group-title="📺英国频道",Channel 4
@@ -45,8 +49,12 @@ http://85.237.89.70:9590/uk-s/E4/index.m3u8
 http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/1014314
 #EXTINF:-1 tvg-id="Film 4" tvg-name="Film 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Film 4.png" group-title="📺英国频道",Film 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98831
+#EXTINF:-1 tvg-id="Film 4" tvg-name="Film 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Film 4.png" group-title="📺英国频道",Film 4
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
 #EXTINF:-1 tvg-id="More 4" tvg-name="More 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/More 4.png" group-title="📺英国频道",More 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37141
+#EXTINF:-1 tvg-id="More 4" tvg-name="More 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/More 4.png" group-title="📺英国频道",More 4
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
 #EXTINF:-1 tvg-id="4 seven" tvg-name="4 seven" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/4 seven.png" group-title="📺英国频道",4 seven
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98856
 #EXTINF:-1 tvg-id="Channel 5" tvg-name="Channel 5" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Channel 5.png" group-title="📺英国频道",Channel 5
@@ -63,6 +71,8 @@ http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/247
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110055
 #EXTINF:-1 tvg-id="S4C" tvg-name="S4C" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/S4C.png" group-title="📺英国频道",S4C
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/269
+#EXTINF:-1 tvg-id="S4C" tvg-name="S4C" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/S4C.png" group-title="📺英国频道",S4C
+http://85.237.89.70:9590/uk-s/S4C/index.m3u8
 #EXTINF:-1 tvg-id="Sky News" tvg-name="Sky News" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky News.png" group-title="📺英国频道",Sky News
 https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
 #EXTINF:-1 tvg-id="Sky Arts" tvg-name="Sky Arts" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Arts.png" group-title="📺英国频道",Sky Arts
@@ -81,20 +91,24 @@ http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/2113490
 http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/128085
 #EXTINF:-1 tvg-id="Sky Kids" tvg-name="Sky Kids" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Kids.png" group-title="📺英国频道",Sky Kids
 http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/595207
-#EXTINF:-1 tvg-id="Sky Kids" tvg-name="Sky Kids" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Kids.png" group-title="📺英国频道",Sky Kids
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="Sky Mix" tvg-name="Sky Mix" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Mix.png" group-title="📺英国频道",Sky Mix
 http://45.139.122.199:2095/Pm2e5NEugM/ngORTY5fvp/25034
 #EXTINF:-1 tvg-id="Sky Nature" tvg-name="Sky Nature" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Nature.png" group-title="📺英国频道",Sky Nature
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/327
+#EXTINF:-1 tvg-id="Sky Nature" tvg-name="Sky Nature" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Nature.png" group-title="📺英国频道",Sky Nature
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 #EXTINF:-1 tvg-id="Sky One" tvg-name="Sky One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky One.png" group-title="📺英国频道",Sky One
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37149
 #EXTINF:-1 tvg-id="Sky Sci-Fi" tvg-name="Sky Sci-Fi" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Sci-Fi.png" group-title="📺英国频道",Sky Sci-Fi
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/329
+#EXTINF:-1 tvg-id="Sky Sci-Fi" tvg-name="Sky Sci-Fi" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Sci-Fi.png" group-title="📺英国频道",Sky Sci-Fi
+http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
 #EXTINF:-1 tvg-id="Sky Witness" tvg-name="Sky Witness" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Witness.png" group-title="📺英国频道",Sky Witness
 http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/297
 #EXTINF:-1 tvg-id="U&Alibi" tvg-name="U&Alibi" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Alibi.png" group-title="📺英国频道",U&Alibi
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98855
+#EXTINF:-1 tvg-id="U&Alibi" tvg-name="U&Alibi" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Alibi.png" group-title="📺英国频道",U&Alibi
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 #EXTINF:-1 tvg-id="U&Dave" tvg-name="U&Dave" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Dave.png" group-title="📺英国频道",U&Dave
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98844
 #EXTINF:-1 tvg-id="U&Dave" tvg-name="U&Dave" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Dave.png" group-title="📺英国频道",U&Dave
@@ -107,6 +121,8 @@ http://163.172.64.96:2017/GBa19qrcQYa3/u2c8FLfgkK/272
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #EXTINF:-1 tvg-id="U&Gold" tvg-name="U&Gold" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Gold.png" group-title="📺英国频道",U&Gold
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/37126
+#EXTINF:-1 tvg-id="U&Gold" tvg-name="U&Gold" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&Gold.png" group-title="📺英国频道",U&Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 #EXTINF:-1 tvg-id="U&W" tvg-name="U&W" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/U&W.png" group-title="📺英国频道",U&W
 http://line.nexstreamvx.sbs/S5EvCA0wfEe1/V570bg5sZs/83056
 #EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CNN.png" group-title="📺美国频道",CNN
@@ -231,8 +247,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 http://cdn5.163189.xyz/163189/cctv6
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-6.png" group-title="📺央视频道",CCTV-6
-http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-7.png" group-title="📺央视频道",CCTV-7
 http://cdn5.163189.xyz/163189/cctv7
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-7.png" group-title="📺央视频道",CCTV-7
@@ -301,6 +315,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 http://183.129.255.66:8480/hls/18/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-17.png" group-title="📺央视频道",CCTV-17
 http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-4K.png" group-title="📺央视频道",CCTV-4K
+http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CCTV-8K.png" group-title="📺央视频道",CCTV-8K
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/CGTN.png" group-title="📺央视频道",CGTN
@@ -387,6 +403,10 @@ https://event.pull.hebtv.com:443/live/live101.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="赤峰新闻综合" tvg-name="赤峰新闻综合" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/赤峰新闻综合.png" group-title="☘️内蒙古频道",赤峰新闻综合
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="哈尔滨新闻综合" tvg-name="哈尔滨新闻综合" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/哈尔滨新闻综合.png" group-title="☘️黑龙江频道",哈尔滨新闻综合
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-id="哈尔滨影视" tvg-name="哈尔滨影视" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/哈尔滨影视.png" group-title="☘️黑龙江频道",哈尔滨影视
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="老故事" tvg-name="重温经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/重温经典.png" group-title="🎬电影频道",重温经典
 http://cdn5.163189.xyz/163189/cwjd
 #EXTINF:-1 tvg-id="老故事" tvg-name="重温经典" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/重温经典.png" group-title="🎬电影频道",重温经典
@@ -465,14 +485,24 @@ http://cdn5.163189.xyz/163189/gdty
 http://cdn5.163189.xyz/163189/wxty
 #EXTINF:-1 tvg-id="TNT SPORTS 1" tvg-name="TNT SPORTS 1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 1.png" group-title="🏀体育频道",TNT SPORTS 1
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/110708
+#EXTINF:-1 tvg-id="TNT SPORTS 1" tvg-name="TNT SPORTS 1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 1.png" group-title="🏀体育频道",TNT SPORTS 1
+http://57.128.184.116:80/stream/729/index.m3u8
 #EXTINF:-1 tvg-id="TNT SPORTS 2" tvg-name="TNT SPORTS 2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 2.png" group-title="🏀体育频道",TNT SPORTS 2
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89213
+#EXTINF:-1 tvg-id="TNT SPORTS 2" tvg-name="TNT SPORTS 2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 2.png" group-title="🏀体育频道",TNT SPORTS 2
+http://57.128.184.116/stream/730/index.m3u8
 #EXTINF:-1 tvg-id="TNT SPORTS 3" tvg-name="TNT SPORTS 3" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 3.png" group-title="🏀体育频道",TNT SPORTS 3
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89212
+#EXTINF:-1 tvg-id="TNT SPORTS 3" tvg-name="TNT SPORTS 3" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 3.png" group-title="🏀体育频道",TNT SPORTS 3
+http://57.128.184.116/stream/731/index.m3u8
 #EXTINF:-1 tvg-id="TNT SPORTS 4" tvg-name="TNT SPORTS 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 4.png" group-title="🏀体育频道",TNT SPORTS 4
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/89211
+#EXTINF:-1 tvg-id="TNT SPORTS 4" tvg-name="TNT SPORTS 4" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/TNT SPORTS 4.png" group-title="🏀体育频道",TNT SPORTS 4
+http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 tvg-id="SKY SPORTS FOOTBALL" tvg-name="SKY SPORTS FOOTBALL" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS FOOTBALL.png" group-title="🏀体育频道",SKY SPORTS FOOTBALL
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120349
+#EXTINF:-1 tvg-id="SKY SPORTS FOOTBALL" tvg-name="SKY SPORTS FOOTBALL" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS FOOTBALL.png" group-title="🏀体育频道",SKY SPORTS FOOTBALL
+http://15.204.22.117/stream/837/index.m3u8
 #EXTINF:-1 tvg-id="SKY SPORTS PREMIER LEAGUE" tvg-name="SKY SPORTS PREMIER LEAGUE" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS PREMIER LEAGUE.png" group-title="🏀体育频道",SKY SPORTS PREMIER LEAGUE
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120355
 #EXTINF:-1 tvg-id="SKY SPORTS ACTION" tvg-name="SKY SPORTS ACTION" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS ACTION.png" group-title="🏀体育频道",SKY SPORTS ACTION
@@ -481,16 +511,26 @@ http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120346
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120352
 #EXTINF:-1 tvg-id="SKY SPORTS NEWS" tvg-name="SKY SPORTS NEWS" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS NEWS.png" group-title="🏀体育频道",SKY SPORTS NEWS
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120353
+#EXTINF:-1 tvg-id="SKY SPORTS NEWS" tvg-name="SKY SPORTS NEWS" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS NEWS.png" group-title="🏀体育频道",SKY SPORTS NEWS
+http://15.204.22.117/stream/1530/index.m3u8
 #EXTINF:-1 tvg-id="SKY SPORTS CRICKET" tvg-name="SKY SPORTS CRICKET" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS CRICKET.png" group-title="🏀体育频道",SKY SPORTS CRICKET
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120347
+#EXTINF:-1 tvg-id="SKY SPORTS CRICKET" tvg-name="SKY SPORTS CRICKET" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS CRICKET.png" group-title="🏀体育频道",SKY SPORTS CRICKET
+http://15.204.22.117/stream/838/index.m3u8
 #EXTINF:-1 tvg-id="Sky Sports Tennis" tvg-name="Sky Sports Tennis" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Sky Sports Tennis.png" group-title="🏀体育频道",Sky Sports Tennis
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120357
 #EXTINF:-1 tvg-id="SKY SPORTS F1" tvg-name="SKY SPORTS F1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS F1.png" group-title="🏀体育频道",SKY SPORTS F1
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120348
+#EXTINF:-1 tvg-id="SKY SPORTS F1" tvg-name="SKY SPORTS F1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS F1.png" group-title="🏀体育频道",SKY SPORTS F1
+http://15.204.22.117/stream/840/index.m3u8
 #EXTINF:-1 tvg-id="SKY SPORTS GOLF" tvg-name="SKY SPORTS GOLF" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS GOLF.png" group-title="🏀体育频道",SKY SPORTS GOLF
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120350
+#EXTINF:-1 tvg-id="SKY SPORTS GOLF" tvg-name="SKY SPORTS GOLF" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS GOLF.png" group-title="🏀体育频道",SKY SPORTS GOLF
+http://15.204.22.117:80/stream/839/index.m3u8
 #EXTINF:-1 tvg-id="SKY SPORTS RACING" tvg-name="SKY SPORTS RACING" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS RACING.png" group-title="🏀体育频道",SKY SPORTS RACING
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120356
+#EXTINF:-1 tvg-id="SKY SPORTS RACING" tvg-name="SKY SPORTS RACING" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/SKY SPORTS RACING.png" group-title="🏀体育频道",SKY SPORTS RACING
+http://15.204.22.117/stream/845/index.m3u8
 #EXTINF:-1 tvg-id="Premier Sports 1" tvg-name="Premier Sports 1" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Premier Sports 1.png" group-title="🏀体育频道",Premier Sports 1
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/98771
 #EXTINF:-1 tvg-id="Premier Sports 2" tvg-name="Premier Sports 2" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/Premier Sports 2.png" group-title="🏀体育频道",Premier Sports 2
@@ -549,5 +589,5 @@ http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2027-01-01 11:56:49
+#EXTINF:-1 tvg-id="BBC One" tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/chihu2006/self-address/main/tv/BBC One.png" group-title="🕘️更新时间",2027-01-02 10:57:12
 http://89.187.179.148:826/TammyMccready/eGj6lFxVyG/120265
